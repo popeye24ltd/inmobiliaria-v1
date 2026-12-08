@@ -1,0 +1,74 @@
+{
+  "propertyId": "prop-102",
+  "title": "Residencia Minimalista Las Cumbres",
+  "initialScene": "sala_principal",
+  "scenes": {
+    "sala_principal": {
+      "id": "sala_principal",
+      "title": "Sala Principal de Estar",
+      "panoramaUrl": "/tours360/prop-102/sala.jpg",
+      "hotspots": [
+        {
+          "pitch": -4.0,
+          "yaw": 115.0,
+          "type": "scene",
+          "text": "Ir a la Cocina",
+          "targetScene": "cocina"
+        },
+        {
+          "pitch": 2.5,
+          "yaw": -30.0,
+          "type": "scene",
+          "text": "Ir a la Terraza",
+          "targetScene": "terraza"
+        },
+        {
+          "pitch": 12.0,
+          "yaw": -50.0,
+          "type": "info",
+          "text": "Piso de mármol Carrara importado y ventanales con control térmico"
+        }
+      ]
+    },
+    "cocina": {
+      "id": "cocina",
+      "title": "Cocina Integral y Barra",
+      "panoramaUrl": "/tours360/prop-102/cocina.jpg",
+      "hotspots": [
+        {
+          "pitch": -2.0,
+          "yaw": -90.0,
+          "type": "scene",
+          "text": "Volver a la Sala",
+          "targetScene": "sala_principal"
+        },
+        {
+          "pitch": 5.0,
+          "yaw": 40.0,
+          "type": "info",
+          "text": "Mobiliario con electrodomésticos empotrados Smeg y cuarzo negro"
+        }
+      ]
+    },
+    "terraza": {
+      "id": "terraza",
+      "title": "Terraza con Vista Panorámica",
+      "panoramaUrl": "/tours360/prop-102/terraza.jpg",
+      "hotspots": [
+        {
+          "pitch": -3.0,
+          "yaw": 170.0,
+          "type": "scene",
+          "text": "Regresar a la Sala",
+          "targetScene": "sala_principal"
+        },
+        {
+          "pitch": 8.0,
+          "yaw": 0.0,
+          "type": "info",
+          "text": "Vista panorámica a la cordillera y área para BBQ"
+        }
+      ]
+    }
+  }
+}

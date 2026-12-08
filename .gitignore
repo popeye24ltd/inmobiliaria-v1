@@ -1,0 +1,17 @@
+﻿# Security & build artifacts
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+*firebase-adminsdk*.json
+serviceAccountKey*.json
+credentials*.json
+token*.json

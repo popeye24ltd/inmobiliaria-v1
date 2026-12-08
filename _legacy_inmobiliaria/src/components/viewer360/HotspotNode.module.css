@@ -1,0 +1,28 @@
+.hotspotBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(8px);
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.hotspotBadge:hover {
+  background: var(--primary);
+  transform: scale(1.05);
+}
+
+.sceneType {
+  border-left: 3px solid #06b6d4;
+}
+
+.infoType {
+  border-left: 3px solid #f59e0b;
+}

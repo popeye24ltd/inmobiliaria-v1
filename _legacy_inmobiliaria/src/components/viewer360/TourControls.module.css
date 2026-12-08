@@ -1,0 +1,64 @@
+.controlsBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1.25rem;
+  background: white;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  margin-top: 1rem;
+  border: 1px solid var(--border-color);
+}
+
+.sceneSelector {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+.sceneTab {
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  border: 1px solid var(--border-color);
+  background: #f8fafc;
+  white-space: nowrap;
+  transition: all 0.2s;
+}
+
+.sceneTab:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.sceneTabActive {
+  background: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.actionButtons {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btnControl {
+  padding: 0.5rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.btnControl:hover {
+  background: #f1f5f9;
+  color: var(--text-main);
+}
